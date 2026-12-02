@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1065,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-158",
+  "project": "seo-services-toowoomba-common-mistakes-bad5cc0f6a9a2fef25b5c544",
+  "parent_t1_ref": "toowoombaseo-015",
+  "node_role": "buffer",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "seo services toowoomba common mistakes",
+  "intended_url": "https://aumedia.neocities.org/seo-services-toowoomba-common-mistakes-bad5cc0f6a9a2fef25b5c544/",
+  "tier": "T2",
+  "writeback_nonce": "7453b7be318f2291",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/toowoombaseo-015/seo-services-toowoomba.html",
+      "anchor": "the main guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
